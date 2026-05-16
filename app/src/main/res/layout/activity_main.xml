@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📚 Namma Pustaka"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Digital Book Library"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/searchBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search Books"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnExplore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explore Books"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/book1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📘 Java Basics"
+            android:textSize="20sp"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:id="@+id/book2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📗 Android Development"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/book3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📕 AI Concepts"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/book4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📙 Python Programming"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/book5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📓 Data Structures"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/book6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📔 Machine Learning"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>
